@@ -2,7 +2,8 @@ import html
 import os
 
 CONTACT = "appdev8661@gmail.com"
-UPDATED = {"en": "October 15, 2026", "ru": "15 октября 2026", "uk": "15 жовтня 2026", "de": "15. Oktober 2026"}
+UPDATED = {"en": "October 21, 2026", "ru": "21 октября 2026", "uk": "21 жовтня 2026", "de": "21. Oktober 2026"}
+SELLS_SUBSCRIPTIONS = False
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ["en", "de", "uk", "ru"]
@@ -315,6 +316,22 @@ def write(lang, name, content):
     with open(os.path.join(folder, name), "w", encoding="utf-8") as file:
         file.write(content)
 
+
+FREE_TERMS = {
+    "en": ("Free", "Stint is free: every feature works without purchases or subscriptions. If paid features appear later, they will be described here and offered in the app before any charge."),
+    "ru": ("Бесплатно", "Stint бесплатен: все функции работают без покупок и подписок. Если позже появятся платные функции, мы опишем их здесь и предложим в приложении до любого списания."),
+    "uk": ("Безкоштовно", "Stint безкоштовний: усі функції працюють без покупок і підписок. Якщо згодом з’являться платні функції, ми опишемо їх тут і запропонуємо в застосунку до будь-якого списання."),
+    "de": ("Kostenlos", "Stint ist kostenlos: Alle Funktionen funktionieren ohne Käufe oder Abos. Sollten später kostenpflichtige Funktionen hinzukommen, beschreiben wir sie hier und bieten sie in der App an, bevor etwas berechnet wird."),
+}
+PAID_HEADINGS = {"Käufe", "Purchases", "Покупки", "Abos", "Subscriptions", "Подписки", "Підписки"}
+PLAN_HEADINGS = {"Kostenlos und Pro", "Free and Pro", "Бесплатно и Pro", "Безкоштовно і Pro"}
+PAID_QUESTION_WORDS = ("subscription", "подписк", "підписк", "Abo")
+
+if not SELLS_SUBSCRIPTIONS:
+    for lang in LANGS:
+        PRIVACY[lang] = [item for item in PRIVACY[lang] if item[0] not in PAID_HEADINGS]
+        TERMS[lang] = [FREE_TERMS[lang] if item[0] in PLAN_HEADINGS else item for item in TERMS[lang] if item[0] not in PAID_HEADINGS]
+        FAQ[lang] = [(q, a.replace(" (Pro)", "")) for q, a in FAQ[lang] if not any(word in q for word in PAID_QUESTION_WORDS)]
 
 for lang in LANGS:
     ui, extra = UI[lang], UI2[lang]
