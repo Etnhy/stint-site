@@ -2,7 +2,7 @@ import html
 import os
 
 CONTACT = "appdev8661@gmail.com"
-UPDATED = {"en": "October 21, 2026", "ru": "21 октября 2026", "uk": "21 жовтня 2026", "de": "21. Oktober 2026"}
+UPDATED = {"en": "December 29, 2026", "ru": "29 декабря 2026", "uk": "29 грудня 2026", "de": "29. Dezember 2026"}
 SELLS_SUBSCRIPTIONS = False
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -21,7 +21,7 @@ PRIVACY = {
         (None, "Stint erhebt keine personenbezogenen Daten. Es gibt kein Konto, keine Anmeldung, keine Analyse, keine Werbung und kein Tracking. Wir betreiben keine Server, die deine Daten empfangen."),
         ("Was auf deinem Gerät bleibt", "Deine Autos, Tankvorgänge und anderen Einträge, Kilometerstände, Wartungspläne, Erinnerungen sowie Fotos von Autos und Belegen werden im privaten Speicher der App auf deinem iPhone gespeichert. Sie sind gemäß deinen iCloud- oder Computer-Einstellungen in den Gerätebackups enthalten. Wir haben keinen Zugriff darauf."),
         ("iCloud-Synchronisierung", "Wenn du bei iCloud angemeldet bist, speichert Stint eine Kopie deiner Daten in deiner privaten iCloud-Datenbank, damit sie auf all deinen Geräten erscheinen und eine Neuinstallation überstehen. Diese Kopie speichert Apple unter deinem Apple Account; wir haben keinen Zugriff darauf. Du kannst iCloud für Stint unter Einstellungen → Apple Account → iCloud ausschalten."),
-        ("Kamera und Fotos", "Stint nutzt die Kamera oder die Fotoauswahl nur, wenn du ein Foto deines Autos oder eines Belegs hinzufügst. Über die Fotoauswahl erhält die App nur Zugriff auf die Fotos, die du auswählst. Fotos werden komprimiert, auf deinem Gerät gespeichert und bei aktivem iCloud mit deinen übrigen Daten in deiner privaten iCloud-Datenbank gesichert."),
+        ("Kamera und Fotos", "Stint nutzt die Kamera oder die Fotoauswahl nur, wenn du ein Foto deines Autos oder eines Belegs hinzufügst oder eine Werkstattrechnung per Foto importierst. Über die Fotoauswahl erhält die App nur Zugriff auf die Fotos, die du auswählst. Fotos werden komprimiert, auf deinem Gerät gespeichert und bei aktivem iCloud mit deinen übrigen Daten in deiner privaten iCloud-Datenbank gesichert. Der Text eines importierten Fotos oder PDFs wird auf deinem iPhone erkannt; das Foto oder die Datei selbst wird weder gespeichert noch gesendet."),
         ("Mitteilungen", "Erinnerungen – auch die Erinnerung vor dem Ende eines kostenlosen Testzeitraums – werden lokal auf deinem iPhone geplant. Es werden keine Push-Server verwendet."),
         ("Widgets, Siri und Kurzbefehle", "Widgets lesen eine kurze Zusammenfassung, die die App in einen Container schreibt, den nur Stint und seine Widgets auf deinem Gerät teilen. Anfragen an Siri und Kurzbefehle verarbeitet Apple gemäß der Datenschutzrichtlinie von Apple; Stint erhält nur die Werte aus deiner Anfrage, etwa einen Betrag oder einen Kilometerstand."),
         ("Käufe", "Abos werden von Apple abgewickelt. Wir erhalten keine Zahlungsdaten. Die App prüft den Abo-Status über StoreKit auf dem Gerät."),
@@ -34,7 +34,7 @@ PRIVACY = {
         (None, "Stint does not collect personal data. There is no account, no sign-in, no analytics, no advertising and no tracking. We do not run servers that receive your data."),
         ("What stays on your device", "Your cars, refuels and other entries, odometer readings, service plans, reminders and photos of cars and receipts are stored in the app’s private storage on your iPhone. They are included in your device backups according to your iCloud or computer backup settings. We cannot access them."),
         ("iCloud sync", "If you are signed in to iCloud, Stint keeps a copy of your data in your private iCloud database so it appears on all your devices and survives reinstalling the app. This copy is stored by Apple under your Apple Account and is protected by it; we have no access to it. You can turn off iCloud for Stint in Settings → Apple Account → iCloud."),
-        ("Camera and photos", "Stint uses the camera or the photo picker only when you add a photo of your car or a receipt. The photo picker gives the app access only to the photos you choose. Photos are compressed, kept on your device and, when iCloud is on, synced with the rest of your data to your private iCloud database."),
+        ("Camera and photos", "Stint uses the camera or the photo picker only when you add a photo of your car or a receipt, or import a work order from a photo. The photo picker gives the app access only to the photos you choose. Photos are compressed, kept on your device and, when iCloud is on, synced with the rest of your data to your private iCloud database. The text in an imported photo or PDF is read on your iPhone; the photo or file itself is not kept or sent anywhere."),
         ("Notifications", "Reminders, including the reminder before a free trial ends, are scheduled locally on your iPhone. No push servers are involved."),
         ("Widgets, Siri and Shortcuts", "Widgets read a short summary that the app writes to a container shared only between Stint and its widgets on your device. Siri and Shortcuts requests are processed by Apple under Apple’s privacy policy; Stint receives only the values from your request, such as an amount or an odometer reading."),
         ("Purchases", "Subscriptions are processed by Apple. We do not receive your payment details. The app checks your subscription status through Apple’s StoreKit on the device."),
@@ -47,7 +47,7 @@ PRIVACY = {
         (None, "Stint не собирает персональные данные. Нет аккаунта, входа, аналитики, рекламы и трекинга. У нас нет серверов, которые получают ваши данные."),
         ("Что остаётся на устройстве", "Машины, заправки и другие записи, пробег, планы обслуживания, напоминания, фото машин и чеков хранятся в закрытом хранилище приложения на вашем iPhone. Они попадают в резервные копии устройства в соответствии с вашими настройками iCloud или компьютера. У нас к ним доступа нет."),
         ("Синхронизация iCloud", "Если вы вошли в iCloud, Stint хранит копию данных в вашей личной базе iCloud, чтобы они были на всех ваших устройствах и сохранялись после переустановки. Эту копию хранит Apple в вашем Apple Account; у нас к ней доступа нет. Отключить iCloud для Stint можно в Настройках → Apple Account → iCloud."),
-        ("Камера и фото", "Stint использует камеру или выбор фото, только когда вы добавляете фото машины или чека. Через выбор фото приложение получает доступ лишь к тем снимкам, которые вы выбрали. Фото сжимаются, хранятся на устройстве и, если включён iCloud, вместе с остальными данными попадают в вашу личную базу iCloud."),
+        ("Камера и фото", "Stint использует камеру или выбор фото, только когда вы добавляете фото машины или чека либо импортируете заказ-наряд с фото. Через выбор фото приложение получает доступ лишь к тем снимкам, которые вы выбрали. Фото сжимаются, хранятся на устройстве и, если включён iCloud, вместе с остальными данными попадают в вашу личную базу iCloud. Текст на импортируемом фото или в PDF распознаётся на iPhone; сам снимок или файл не сохраняется и никуда не отправляется."),
         ("Уведомления", "Напоминания — в том числе напоминание перед концом бесплатного пробного периода — планируются локально на iPhone. Push-серверы не используются."),
         ("Виджеты, Siri и Быстрые команды", "Виджеты читают короткую сводку, которую приложение записывает в контейнер, общий только для Stint и его виджетов на вашем устройстве. Запросы Siri и Быстрых команд обрабатывает Apple по своей политике конфиденциальности; Stint получает только значения из запроса — например, сумму или пробег."),
         ("Покупки", "Подписки обрабатывает Apple. Мы не получаем ваши платёжные данные. Приложение проверяет статус подписки через StoreKit на устройстве."),
@@ -60,7 +60,7 @@ PRIVACY = {
         (None, "Stint не збирає персональні дані. Немає акаунта, входу, аналітики, реклами й трекінгу. У нас немає серверів, які отримують ваші дані."),
         ("Що залишається на пристрої", "Авто, заправки та інші записи, пробіг, плани обслуговування, нагадування, фото авто й чеків зберігаються в закритому сховищі застосунку на вашому iPhone. Вони потрапляють до резервних копій пристрою відповідно до ваших налаштувань iCloud або компʼютера. Ми не маємо до них доступу."),
         ("Синхронізація iCloud", "Якщо ви увійшли в iCloud, Stint зберігає копію даних у вашій особистій базі iCloud, щоб вони були на всіх ваших пристроях і зберігалися після перевстановлення. Цю копію зберігає Apple у вашому Apple Account; ми не маємо до неї доступу. Вимкнути iCloud для Stint можна в Параметрах → Apple Account → iCloud."),
-        ("Камера і фото", "Stint використовує камеру або вибір фото лише тоді, коли ви додаєте фото авто чи чека. Через вибір фото застосунок отримує доступ тільки до знімків, які ви обрали. Фото стискаються, зберігаються на пристрої і, якщо ввімкнено iCloud, разом з іншими даними потрапляють у вашу особисту базу iCloud."),
+        ("Камера і фото", "Stint використовує камеру або вибір фото лише тоді, коли ви додаєте фото авто чи чека або імпортуєте наряд із фото. Через вибір фото застосунок отримує доступ тільки до знімків, які ви обрали. Фото стискаються, зберігаються на пристрої і, якщо ввімкнено iCloud, разом з іншими даними потрапляють у вашу особисту базу iCloud. Текст на імпортованому фото чи в PDF розпізнається на iPhone; сам знімок або файл не зберігається й нікуди не надсилається."),
         ("Сповіщення", "Нагадування — зокрема нагадування перед завершенням безкоштовного пробного періоду — плануються локально на iPhone. Push-сервери не використовуються."),
         ("Віджети, Siri та Швидкі команди", "Віджети читають коротке зведення, яке застосунок записує в контейнер, спільний лише для Stint і його віджетів на вашому пристрої. Запити Siri та Швидких команд обробляє Apple згідно зі своєю політикою конфіденційності; Stint отримує лише значення із запиту — наприклад, суму чи пробіг."),
         ("Покупки", "Підписки обробляє Apple. Ми не отримуємо ваших платіжних даних. Застосунок перевіряє статус підписки через StoreKit на пристрої."),
@@ -149,38 +149,42 @@ UI2 = {
 
 FAQ = {
     "en": [
-        ("I got a new iPhone — where is my data?", "Sign in with the same Apple Account and keep iCloud on for Stint (Settings → your name → iCloud). On first launch Stint looks for your data in iCloud for a few seconds and brings your cars back. If sync has a problem, Stint shows it in Settings → Sync."),
+        ("I got a new iPhone — where is my data?", "Sign in with the same Apple Account and keep iCloud on for Stint (Settings → your name → iCloud). On first launch Stint looks for your data in iCloud for up to a minute and brings your cars back. If sync has a problem, Stint shows it in Settings → Sync."),
         ("How do I restore my subscription?", "Open Stint → Settings → Subscription → Restore purchases. Use the same Apple Account you bought it with."),
         ("How do I cancel the subscription or the free trial?", "On your iPhone open Settings → Apple Account → Subscriptions, or Stint → Settings → Manage subscription. Cancel at least 24 hours before the period ends. Stint reminds you two days before a trial ends."),
         ("Reminders don’t arrive", "Allow notifications for Stint in iPhone Settings → Notifications. The reminder time is in Stint → Settings → Reminders. A plan needs a starting point: mark when you last did the service, then Stint can count the next date."),
-        ("How do I move my log from Fuelio or Drivvo?", "Export a CSV in your old app. In Stint open Settings → Data → Import from another app and pick the file. Duplicates are skipped, and the last import can be undone."),
+        ("How do I move my log from Fuelio or Drivvo?", "Export a CSV in your old app. In Stint open Settings → Data → Import file, notes or photo and pick the file. Duplicates are skipped, and the last import can be undone."),
+        ("I kept my log in notes or on paper. Can I bring it over?", "Yes. In Stint open Settings → Data → Import file, notes or photo. Paste the text, one job per line, or choose a PDF or a photo of a work order. Stint reads it on your iPhone, and you check every entry before it is added. Dates that are not in the text are estimated from the mileage."),
         ("How do I back up or export my data?", "Settings → Data → Export to CSV saves every log entry. A PDF history of a car (Pro) is in the car’s card. With iCloud on, everything is also kept in your private iCloud."),
         ("How do I delete my data?", "To erase everything, open Stint → Settings → Erase all data: cars, entries, plans and photos are deleted here and in iCloud on all your devices. Single entries and cars can be deleted in the app too."),
     ],
     "ru": [
-        ("Новый iPhone — где мои данные?", "Войдите в тот же Apple Account и оставьте iCloud для Stint включённым (Настройки → ваше имя → iCloud). При первом запуске Stint несколько секунд ищет данные в iCloud и возвращает машины. Если с синхронизацией что-то не так, Stint покажет это в Настройках → Синхронизация."),
+        ("Новый iPhone — где мои данные?", "Войдите в тот же Apple Account и оставьте iCloud для Stint включённым (Настройки → ваше имя → iCloud). При первом запуске Stint до минуты ищет данные в iCloud и возвращает машины. Если с синхронизацией что-то не так, Stint покажет это в Настройках → Синхронизация."),
         ("Как восстановить подписку?", "Откройте Stint → Настройки → Подписка → Восстановить покупки. Нужен тот же Apple Account, с которого была покупка."),
         ("Как отменить подписку или пробный период?", "На iPhone: Настройки → Apple Account → Подписки, или в Stint → Настройки → Управлять подпиской. Отмените не позже чем за 24 часа до конца периода. За два дня до конца пробного периода Stint напомнит."),
         ("Не приходят напоминания", "Разрешите уведомления для Stint в Настройках iPhone → Уведомления. Время напоминаний — в Stint → Настройки → Напоминания. Плану нужна точка отсчёта: отметьте, когда делали в последний раз, — тогда Stint посчитает следующий срок."),
-        ("Как перенести журнал из Fuelio или Drivvo?", "Выгрузите CSV в старом приложении. В Stint откройте Настройки → Данные → Импорт из другого приложения и выберите файл. Повторы пропускаются, последний импорт можно отменить."),
+        ("Как перенести журнал из Fuelio или Drivvo?", "Выгрузите CSV в старом приложении. В Stint откройте Настройки → Данные → Импорт файла, заметок или фото и выберите файл. Повторы пропускаются, последний импорт можно отменить."),
+        ("Я вёл записи в заметках или на бумаге. Можно их перенести?", "Да. В Stint откройте Настройки → Данные → Импорт файла, заметок или фото. Вставьте текст, по одной работе на строку, либо выберите PDF или фото заказ-наряда. Stint прочитает его на iPhone, а вы проверите каждую запись перед добавлением. Если дат в тексте нет, они прикидываются по пробегу."),
         ("Как сделать резервную копию или выгрузить данные?", "Настройки → Данные → Экспорт в CSV сохраняет все записи журнала. PDF-история машины (Pro) — в карточке машины. С включённым iCloud всё хранится и в вашем личном iCloud."),
         ("Как удалить свои данные?", "Чтобы удалить всё, откройте Stint → Настройки → «Стереть все данные»: машины, записи, планы и фото удалятся здесь и в iCloud на всех ваших устройствах. Отдельные записи и машины тоже можно удалить в приложении."),
     ],
     "uk": [
-        ("Новий iPhone — де мої дані?", "Увійдіть у той самий Apple Account і залиште iCloud для Stint увімкненим (Параметри → ваше імʼя → iCloud). Під час першого запуску Stint кілька секунд шукає дані в iCloud і повертає авто. Якщо із синхронізацією щось не так, Stint покаже це в Налаштуваннях → Синхронізація."),
+        ("Новий iPhone — де мої дані?", "Увійдіть у той самий Apple Account і залиште iCloud для Stint увімкненим (Параметри → ваше імʼя → iCloud). Під час першого запуску Stint до хвилини шукає дані в iCloud і повертає авто. Якщо із синхронізацією щось не так, Stint покаже це в Налаштуваннях → Синхронізація."),
         ("Як відновити підписку?", "Відкрийте Stint → Налаштування → Підписка → Відновити покупки. Потрібен той самий Apple Account, з якого була покупка."),
         ("Як скасувати підписку або пробний період?", "На iPhone: Параметри → Apple Account → Підписки, або в Stint → Налаштування → Керувати підпискою. Скасуйте щонайменше за 24 години до кінця періоду. За два дні до кінця пробного періоду Stint нагадає."),
         ("Не приходять нагадування", "Дозвольте сповіщення для Stint у Параметрах iPhone → Сповіщення. Час нагадувань — у Stint → Налаштування → Нагадування. Плану потрібна точка відліку: позначте, коли робили востаннє, — тоді Stint порахує наступний строк."),
-        ("Як перенести журнал із Fuelio чи Drivvo?", "Вивантажте CSV у старому застосунку. У Stint відкрийте Налаштування → Дані → Імпорт з іншого застосунку й оберіть файл. Повтори пропускаються, останній імпорт можна скасувати."),
+        ("Як перенести журнал із Fuelio чи Drivvo?", "Вивантажте CSV у старому застосунку. У Stint відкрийте Налаштування → Дані → Імпорт файлу, нотаток або фото й оберіть файл. Повтори пропускаються, останній імпорт можна скасувати."),
+        ("Записи були в нотатках або на папері. Чи можна їх перенести?", "Так. У Stint відкрийте Налаштування → Дані → Імпорт файлу, нотаток або фото. Вставте текст, по одній роботі на рядок, або оберіть PDF чи фото наряду. Stint прочитає його на iPhone, а ви перевірите кожен запис перед додаванням. Якщо дат у тексті немає, вони приблизно рахуються за пробігом."),
         ("Як зробити резервну копію або вивантажити дані?", "Налаштування → Дані → Експорт у CSV зберігає всі записи журналу. PDF-історія авто (Pro) — у картці авто. З увімкненим iCloud усе зберігається й у вашому особистому iCloud."),
         ("Як видалити свої дані?", "Щоб видалити все, відкрийте Stint → Налаштування → «Стерти всі дані»: авто, записи, плани й фото видаляться тут і в iCloud на всіх ваших пристроях. Окремі записи й авто теж можна видалити в застосунку."),
     ],
     "de": [
-        ("Neues iPhone – wo sind meine Daten?", "Melde dich mit demselben Apple Account an und lass iCloud für Stint eingeschaltet (Einstellungen → dein Name → iCloud). Beim ersten Start sucht Stint einige Sekunden in iCloud nach deinen Daten und holt deine Autos zurück. Gibt es ein Problem mit der Synchronisierung, zeigt Stint es unter Einstellungen → Synchronisierung."),
+        ("Neues iPhone – wo sind meine Daten?", "Melde dich mit demselben Apple Account an und lass iCloud für Stint eingeschaltet (Einstellungen → dein Name → iCloud). Beim ersten Start sucht Stint bis zu eine Minute in iCloud nach deinen Daten und holt deine Autos zurück. Gibt es ein Problem mit der Synchronisierung, zeigt Stint es unter Einstellungen → Synchronisierung."),
         ("Wie stelle ich mein Abo wieder her?", "Öffne Stint → Einstellungen → Abo → Käufe wiederherstellen. Nutze denselben Apple Account wie beim Kauf."),
         ("Wie kündige ich das Abo oder die Testphase?", "Auf dem iPhone unter Einstellungen → Apple Account → Abonnements oder in Stint → Einstellungen → Abo verwalten. Kündige mindestens 24 Stunden vor Ende des Zeitraums. Zwei Tage vor Ende der Testphase erinnert dich Stint."),
         ("Erinnerungen kommen nicht an", "Erlaube Mitteilungen für Stint in den iPhone-Einstellungen → Mitteilungen. Die Uhrzeit der Erinnerungen findest du in Stint → Einstellungen → Erinnerungen. Ein Plan braucht einen Startpunkt: Trage ein, wann du die Wartung zuletzt gemacht hast, dann berechnet Stint den nächsten Termin."),
-        ("Wie übernehme ich mein Logbuch aus Fuelio oder Drivvo?", "Exportiere in der alten App eine CSV-Datei. Öffne in Stint Einstellungen → Daten → Aus anderer App importieren und wähle die Datei. Doppelte Einträge werden übersprungen, der letzte Import lässt sich rückgängig machen."),
+        ("Wie übernehme ich mein Logbuch aus Fuelio oder Drivvo?", "Exportiere in der alten App eine CSV-Datei. Öffne in Stint Einstellungen → Daten → Datei, Notizen, Foto importieren und wähle die Datei. Doppelte Einträge werden übersprungen, der letzte Import lässt sich rückgängig machen."),
+        ("Ich habe alles in Notizen oder auf Papier. Kann ich das übernehmen?", "Ja. Öffne in Stint Einstellungen → Daten → Datei, Notizen, Foto importieren. Füge den Text ein, eine Arbeit pro Zeile, oder wähle ein PDF oder Foto der Rechnung. Stint liest es auf dem iPhone, und du prüfst jeden Eintrag vor dem Hinzufügen. Fehlende Daten werden aus dem Kilometerstand geschätzt."),
         ("Wie sichere oder exportiere ich meine Daten?", "Einstellungen → Daten → Als CSV exportieren speichert alle Einträge. Den PDF-Verlauf eines Autos (Pro) findest du in der Karte des Autos. Mit iCloud wird zusätzlich alles in deiner privaten iCloud gespeichert."),
         ("Wie lösche ich meine Daten?", "Um alles zu löschen, öffne Stint → Einstellungen → Alle Daten löschen: Autos, Einträge, Pläne und Fotos werden hier und in iCloud auf allen deinen Geräten gelöscht. Einzelne Einträge und Autos kannst du ebenfalls in der App löschen."),
     ],
@@ -327,8 +331,18 @@ PAID_HEADINGS = {"Käufe", "Purchases", "Покупки", "Abos", "Subscriptions
 PLAN_HEADINGS = {"Kostenlos und Pro", "Free and Pro", "Бесплатно и Pro", "Безкоштовно і Pro"}
 PAID_QUESTION_WORDS = ("subscription", "подписк", "підписк", "Abo")
 
+FREE_NOTIFICATIONS = {
+    "en": ("Notifications", "Reminders are scheduled locally on your iPhone. No push servers are involved."),
+    "ru": ("Уведомления", "Напоминания планируются локально на iPhone. Push-серверы не используются."),
+    "uk": ("Сповіщення", "Нагадування плануються локально на iPhone. Push-сервери не використовуються."),
+    "de": ("Mitteilungen", "Erinnerungen werden lokal auf deinem iPhone geplant. Es werden keine Push-Server verwendet."),
+}
+FREE_TERMS_HINT = {"en": "Estimates and liability", "ru": "Расчёты и ответственность", "uk": "Розрахунки та відповідальність", "de": "Berechnungen und Haftung"}
+
 if not SELLS_SUBSCRIPTIONS:
     for lang in LANGS:
+        UI[lang]["terms_hint"] = FREE_TERMS_HINT[lang]
+        PRIVACY[lang] = [FREE_NOTIFICATIONS[lang] if item[0] == FREE_NOTIFICATIONS[lang][0] else item for item in PRIVACY[lang]]
         PRIVACY[lang] = [item for item in PRIVACY[lang] if item[0] not in PAID_HEADINGS]
         TERMS[lang] = [FREE_TERMS[lang] if item[0] in PLAN_HEADINGS else item for item in TERMS[lang] if item[0] not in PAID_HEADINGS]
         FAQ[lang] = [(q, a.replace(" (Pro)", "")) for q, a in FAQ[lang] if not any(word in q for word in PAID_QUESTION_WORDS)]
