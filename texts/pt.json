@@ -1,0 +1,122 @@
+{
+ "updated": "29 de dezembro de 2026",
+ "ui": {
+  "privacy": "Política de Privacidade",
+  "terms": "Termos de Uso",
+  "updated": "Atualizado em",
+  "tagline": "Um diário tranquilo para o seu carro: abastecimentos, planos de manutenção e lembretes.",
+  "privacy_hint": "O que o Stint guarda e onde",
+  "terms_hint": "Estimativas e responsabilidade",
+  "contact": "Contato"
+ },
+ "ui2": {
+  "support": "Suporte",
+  "support_hint": "Respostas e como falar com a gente",
+  "doc": "Documento",
+  "hero_title": "Seu carro em boas mãos",
+  "chips": [
+   "Óleo · em 4.200 km",
+   "Seguro · 12 de março",
+   "PDF para a venda"
+  ],
+  "faq": "Perguntas e respostas",
+  "write": "Escreva para nós",
+  "write_hint": "Não achou a resposta? Respondemos em até alguns dias. Informe a versão do app (Stint → Ajustes, no fim da tela) e o modelo do seu iPhone.",
+  "subject": "Suporte do Stint",
+  "legal": "Documentos"
+ },
+ "privacy": [
+  [
+   null,
+   "O Stint não coleta dados pessoais. Não há conta, login, análise de uso, publicidade nem rastreamento. Não mantemos servidores que recebam seus dados."
+  ],
+  [
+   "O que fica no seu aparelho",
+   "Seus carros, abastecimentos e outros registros, leituras do odômetro, planos de manutenção, lembretes e fotos de carros e recibos ficam no armazenamento privado do app, no seu iPhone. Eles entram nos backups do aparelho de acordo com os seus ajustes de backup no iCloud ou no computador. Nós não temos acesso a eles."
+  ],
+  [
+   "Sincronização com o iCloud",
+   "Se você iniciou a sessão no iCloud, o Stint mantém uma cópia dos seus dados no seu banco de dados privado do iCloud, para que eles apareçam em todos os seus aparelhos e não se percam se você reinstalar o app. Essa cópia é armazenada pela Apple na sua Conta Apple e protegida por ela; nós não temos acesso. Você pode desativar o iCloud para o Stint em Ajustes → Conta Apple → iCloud."
+  ],
+  [
+   "Câmera e fotos",
+   "O Stint só usa a câmera ou o seletor de fotos quando você adiciona uma foto do carro ou de um recibo, ou importa uma ordem de serviço por foto. O seletor dá ao app acesso apenas às fotos que você escolhe. As fotos são comprimidas, ficam no seu aparelho e, com o iCloud ativado, são sincronizadas com o restante dos dados no seu banco de dados privado do iCloud. O texto de uma foto ou de um PDF importado é lido no seu iPhone; a foto ou o arquivo em si não é guardado nem enviado a lugar nenhum."
+  ],
+  [
+   "Notificações",
+   "Os lembretes são programados localmente, no seu iPhone. Nenhum servidor de push é usado."
+  ],
+  [
+   "Widgets, Siri e Atalhos",
+   "Os widgets leem um resumo curto que o app grava em um espaço compartilhado apenas entre o Stint e seus widgets, no seu aparelho. Os pedidos à Siri e ao app Atalhos são processados pela Apple, conforme a política de privacidade da Apple; o Stint recebe apenas os valores do seu pedido, como um valor pago ou uma leitura do odômetro."
+  ],
+  [
+   "Exportação e importação",
+   "Os arquivos CSV e PDF são criados no seu aparelho e só vão para onde você decidir enviá-los. Quando você importa um arquivo, o Stint lê apenas o arquivo escolhido, no próprio aparelho, adiciona os registros ao seu histórico e não guarda nem envia o arquivo."
+  ],
+  [
+   "Como apagar seus dados",
+   "Você pode apagar registros e carros no app, ou tudo de uma vez em Ajustes → Apagar todos os dados. Ao apagar o app, todos os dados dele saem do aparelho; os dados no iCloud são removidos quando você os apaga no app ou nos ajustes de armazenamento do iCloud."
+  ],
+  [
+   "Crianças",
+   "O Stint não é voltado para menores de 13 anos e não coleta intencionalmente nenhuma informação deles."
+  ],
+  [
+   "Alterações",
+   "Se esta política mudar, vamos atualizar esta página e a data acima."
+  ]
+ ],
+ "terms": [
+  [
+   null,
+   "Ao usar o Stint, você concorda com estes Termos e com o <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">Contrato de Licença de Usuário Final de Aplicativo Licenciado</a> da Apple."
+  ],
+  [
+   "Grátis",
+   "O Stint é grátis: todos os recursos funcionam sem compras nem assinaturas. Se um dia houver recursos pagos, eles serão descritos aqui e apresentados no app antes de qualquer cobrança."
+  ],
+  [
+   "Estimativas, não recomendações",
+   "O consumo, o custo por quilômetro, as previsões de quilometragem e os lembretes são calculados com os dados que você informa e podem não ser exatos. Siga sempre o plano de manutenção do fabricante do veículo e os prazos legais, como os de seguro e vistoria. Não nos responsabilizamos por manutenções perdidas, multas ou danos."
+  ],
+  [
+   "Seus dados",
+   "Seus dados ficam no seu aparelho. Manter cópias de segurança é responsabilidade sua: a exportação em CSV salva o seu histórico, e a importação traz tudo de volta."
+  ],
+  [
+   "O app",
+   "O Stint é fornecido “no estado em que se encontra”. Podemos alterar ou remover recursos. Na extensão máxima permitida pela lei, não respondemos por danos indiretos ou consequenciais decorrentes do uso do app."
+  ],
+  [
+   "Alterações",
+   "Se estes Termos mudarem, vamos atualizar esta página e a data acima. Ao continuar usando o Stint, você aceita os Termos atualizados."
+  ]
+ ],
+ "faq": [
+  [
+   "Troquei de iPhone — cadê meus dados?",
+   "Inicie a sessão com a mesma Conta Apple e deixe o iCloud ativado para o Stint (Ajustes → seu nome → iCloud). Na primeira abertura, o Stint procura seus dados no iCloud por até um minuto e traz seus carros de volta. Se houver algum problema, ele aparece no Stint em Ajustes → Sincronização."
+  ],
+  [
+   "Os lembretes não chegam",
+   "Permita as notificações do Stint em Ajustes → Notificações, no iPhone. O horário dos avisos fica em Stint → Ajustes → Lembretes. Todo plano precisa de um ponto de partida: marque quando o serviço foi feito pela última vez, e o Stint calcula a próxima data."
+  ],
+  [
+   "Como trago meu histórico do Fuelio ou do Drivvo?",
+   "Exporte um CSV no app antigo. No Stint, abra Ajustes → Dados → Importar arquivo, anotações ou foto e escolha o arquivo. Os registros repetidos são ignorados, e dá para desfazer a última importação."
+  ],
+  [
+   "Eu anotava tudo no bloco de notas ou no papel. Dá para trazer?",
+   "Dá, sim. No Stint, abra Ajustes → Dados → Importar arquivo, anotações ou foto. Cole o texto, um serviço por linha, ou escolha um PDF ou a foto de uma ordem de serviço. O Stint lê tudo no seu iPhone, e você confere cada registro antes de adicionar. As datas que não estão no texto são estimadas pela quilometragem."
+  ],
+  [
+   "Como faço backup ou exporto meus dados?",
+   "Ajustes → Dados → Exportar em CSV salva todos os registros. O histórico em PDF fica na ficha de cada carro. Com o iCloud ativado, tudo também fica guardado no seu iCloud privado."
+  ],
+  [
+   "Como apago meus dados?",
+   "Para apagar tudo, abra Stint → Ajustes → Apagar todos os dados: carros, registros, planos e fotos são apagados aqui e no iCloud, em todos os seus aparelhos. Também dá para apagar registros e carros um por um no app."
+  ]
+ ]
+}

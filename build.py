@@ -1,4 +1,5 @@
 import html
+import json
 import os
 
 CONTACT = "appdev8661@gmail.com"
@@ -7,7 +8,9 @@ SELLS_SUBSCRIPTIONS = False
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ["en", "de", "uk", "ru"]
-LANG_NAMES = {"en": "EN", "de": "DE", "uk": "UA", "ru": "RU"}
+TEXTS = ["es", "fr", "it", "pl", "pt", "ja", "zh-hans", "zh-hant"]
+LANG_NAMES = {"en": "English", "de": "Deutsch", "uk": "Українська", "ru": "Русский", "es": "Español", "fr": "Français", "it": "Italiano", "pl": "Polski", "pt": "Português", "ja": "日本語", "zh-hans": "简体中文", "zh-hant": "繁體中文"}
+LANG_CODES = {"pt": "pt-BR", "zh-hans": "zh-Hans", "zh-hant": "zh-Hant"}
 
 UI = {
     "en": {"privacy": "Privacy Policy", "terms": "Terms of Use", "updated": "Last updated", "tagline": "A calm logbook for your car: refuels, service plans and reminders.", "privacy_hint": "What Stint stores and where", "terms_hint": "Subscriptions, estimates and liability", "contact": "Contact"},
@@ -208,16 +211,16 @@ def lang_nav(lang, page):
     for other in LANGS:
         href = f"{depth(lang)}{prefix(other)}{page}"
         current = ' aria-current="page"' if other == lang else ""
-        links.append(f'<a href="{href}" lang="{other}" hreflang="{other}"{current}>{LANG_NAMES[other]}</a>')
-    return '<nav class="lang" aria-label="Language">' + "".join(links) + "</nav>"
+        links.append(f'<a href="{href}" lang="{LANG_CODES.get(other, other)}" hreflang="{LANG_CODES.get(other, other)}"{current}>{LANG_NAMES[other]}</a>')
+    return f'<details class="lang"><summary aria-label="Language: {LANG_NAMES[lang]}">{LANG_NAMES[lang]}{CHEVRON}</summary><nav aria-label="Language">' + "".join(links) + "</nav></details>"
 
 
 def page(lang, name, title, body, description):
     root = depth(lang)
     ui, extra = UI[lang], UI2[lang]
-    alternates = "\n".join(f'<link rel="alternate" hreflang="{other}" href="{depth(lang)}{prefix(other)}{name}">' for other in LANGS)
+    alternates = "\n".join(f'<link rel="alternate" hreflang="{LANG_CODES.get(other, other)}" href="{depth(lang)}{prefix(other)}{name}">' for other in LANGS)
     return f"""<!doctype html>
-<html lang="{lang}">
+<html lang="{LANG_CODES.get(lang, lang)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -346,6 +349,16 @@ if not SELLS_SUBSCRIPTIONS:
         PRIVACY[lang] = [item for item in PRIVACY[lang] if item[0] not in PAID_HEADINGS]
         TERMS[lang] = [FREE_TERMS[lang] if item[0] in PLAN_HEADINGS else item for item in TERMS[lang] if item[0] not in PAID_HEADINGS]
         FAQ[lang] = [(q, a.replace(" (Pro)", "")) for q, a in FAQ[lang] if not any(word in q for word in PAID_QUESTION_WORDS)]
+
+if SELLS_SUBSCRIPTIONS:
+    raise SystemExit("Site/texts describe the free version: add the subscription sections first")
+
+for lang in TEXTS:
+    with open(os.path.join(ROOT, "texts", f"{lang}.json"), encoding="utf-8") as file:
+        texts = json.load(file)
+    UPDATED[lang], UI[lang], UI2[lang] = texts["updated"], texts["ui"], texts["ui2"]
+    PRIVACY[lang], TERMS[lang], FAQ[lang] = texts["privacy"], texts["terms"], texts["faq"]
+LANGS += TEXTS
 
 for lang in LANGS:
     ui, extra = UI[lang], UI2[lang]

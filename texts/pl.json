@@ -1,0 +1,122 @@
+{
+ "updated": "29 grudnia 2026",
+ "ui": {
+  "privacy": "Polityka prywatności",
+  "terms": "Warunki korzystania",
+  "updated": "Ostatnia aktualizacja",
+  "tagline": "Spokojny dziennik auta: tankowania, plany serwisowe i przypomnienia.",
+  "privacy_hint": "Co Stint przechowuje i gdzie",
+  "terms_hint": "Szacunki i odpowiedzialność",
+  "contact": "Kontakt"
+ },
+ "ui2": {
+  "support": "Pomoc",
+  "support_hint": "Odpowiedzi i kontakt z nami",
+  "doc": "Dokument",
+  "hero_title": "Twoje auto pod dobrą opieką",
+  "chips": [
+   "Olej · za 4200 km",
+   "Ubezpieczenie · 12 marca",
+   "PDF dla kupującego"
+  ],
+  "faq": "Pytania i odpowiedzi",
+  "write": "Napisz do nas",
+  "write_hint": "Nie ma tu odpowiedzi? Odpisujemy w ciągu kilku dni. Podaj wersję aplikacji (Stint → Ustawienia, na samym dole) i model iPhone’a.",
+  "subject": "Stint – pomoc",
+  "legal": "Dokumenty"
+ },
+ "privacy": [
+  [
+   null,
+   "Stint nie zbiera danych osobowych. Nie ma konta, logowania, analityki, reklam ani śledzenia. Nie prowadzimy serwerów, na które trafiałyby twoje dane."
+  ],
+  [
+   "Co zostaje na twoim urządzeniu",
+   "Auta, tankowania i inne wpisy, odczyty przebiegu, plany serwisowe, przypomnienia oraz zdjęcia aut i paragonów są zapisane w prywatnej pamięci aplikacji na twoim iPhonie. Trafiają do backupów urządzenia zgodnie z twoimi ustawieniami backupu w iCloud lub na komputerze. Nie mamy do nich dostępu."
+  ],
+  [
+   "Synchronizacja z iCloud",
+   "Jeśli korzystasz z iCloud, Stint trzyma kopię danych w twojej prywatnej bazie iCloud, żeby były na wszystkich twoich urządzeniach i przetrwały ponowną instalację aplikacji. Kopię przechowuje firma Apple na twoim koncie Apple, które ją chroni; my nie mamy do niej dostępu. iCloud dla Stint możesz wyłączyć w Ustawienia → Konto Apple → iCloud."
+  ],
+  [
+   "Aparat i zdjęcia",
+   "Stint używa aparatu lub wyboru zdjęć tylko wtedy, gdy dodajesz zdjęcie auta albo paragonu lub importujesz fakturę z warsztatu ze zdjęcia. Aplikacja widzi wyłącznie zdjęcia, które wybierzesz. Zdjęcia są kompresowane, zapisywane na urządzeniu i – przy włączonym iCloud – synchronizowane z resztą danych w twojej prywatnej bazie iCloud. Tekst z importowanego zdjęcia lub pliku PDF jest odczytywany na iPhonie; samo zdjęcie ani plik nie są zapisywane ani nigdzie wysyłane."
+  ],
+  [
+   "Powiadomienia",
+   "Przypomnienia są planowane lokalnie na twoim iPhonie. Nie używamy serwerów push."
+  ],
+  [
+   "Widżety, Siri i Skróty",
+   "Widżety czytają krótkie podsumowanie, które aplikacja zapisuje na urządzeniu w miejscu wspólnym tylko dla Stint i jego widżetów. Polecenia Siri i Skrótów przetwarza Apple zgodnie ze swoją polityką prywatności; Stint dostaje tylko wartości z polecenia, na przykład kwotę lub przebieg."
+  ],
+  [
+   "Eksport i import",
+   "Pliki CSV i PDF powstają na twoim urządzeniu i trafiają tylko tam, gdzie je wyślesz. Przy imporcie Stint czyta na urządzeniu tylko wybrany plik, dodaje wpisy do dziennika i nie zapisuje ani nie wysyła samego pliku."
+  ],
+  [
+   "Usuwanie danych",
+   "Wpisy i auta możesz usuwać w aplikacji, a wszystko naraz w Ustawienia → Wymaż wszystkie dane. Usunięcie aplikacji kasuje jej dane z urządzenia; dane w iCloud znikną, gdy usuniesz je w aplikacji lub w ustawieniach miejsca w iCloud."
+  ],
+  [
+   "Dzieci",
+   "Stint nie jest przeznaczony dla dzieci poniżej 13 lat i świadomie nie zbiera o nich żadnych informacji."
+  ],
+  [
+   "Zmiany",
+   "Jeśli ta polityka się zmieni, zaktualizujemy tę stronę i datę u góry."
+  ]
+ ],
+ "terms": [
+  [
+   null,
+   "Korzystając ze Stint, akceptujesz te warunki oraz <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\">umowę licencyjną użytkownika końcowego licencjonowanej aplikacji</a> firmy Apple."
+  ],
+  [
+   "Za darmo",
+   "Stint jest darmowy: wszystkie funkcje działają bez zakupów i subskrypcji. Jeśli kiedyś pojawią się płatne funkcje, opiszemy je tutaj i pokażemy w aplikacji, zanim pobierzemy jakąkolwiek opłatę."
+  ],
+  [
+   "Szacunki, nie porady",
+   "Spalanie, koszt kilometra, prognozy przebiegu i przypomnienia są wyliczane z wpisanych przez ciebie danych i mogą być niedokładne. Zawsze trzymaj się harmonogramu serwisowego producenta i terminów wynikających z prawa, takich jak OC i badanie techniczne. Nie odpowiadamy za pominięty serwis, mandaty ani szkody."
+  ],
+  [
+   "Twoje dane",
+   "Dane są zapisane na twoim urządzeniu. Za kopie zapasowe odpowiadasz ty: eksport CSV zapisuje dziennik, a import go przywraca."
+  ],
+  [
+   "Aplikacja",
+   "Stint jest udostępniany w stanie takim, w jakim jest („as is”). Możemy zmieniać lub usuwać funkcje. W najszerszym zakresie dozwolonym przez prawo nie odpowiadamy za szkody pośrednie ani wtórne wynikające z korzystania z aplikacji."
+  ],
+  [
+   "Zmiany",
+   "Jeśli te warunki się zmienią, zaktualizujemy tę stronę i datę u góry. Dalsze korzystanie ze Stint oznacza akceptację nowych warunków."
+  ]
+ ],
+ "faq": [
+  [
+   "Mam nowego iPhone’a – gdzie są moje dane?",
+   "Zaloguj się na tym samym koncie Apple i zostaw włączony iCloud dla Stint (Ustawienia → twoje imię i nazwisko → iCloud). Przy pierwszym uruchomieniu Stint do minuty szuka twoich danych w iCloud i przywraca auta. Jeśli synchronizacja ma problem, zobaczysz to w Ustawienia → Synchronizacja."
+  ],
+  [
+   "Przypomnienia nie przychodzą",
+   "Włącz powiadomienia dla Stint w iPhonie: Ustawienia → Powiadomienia. Godzinę przypomnień ustawisz w Stint → Ustawienia → Przypomnienia. Plan potrzebuje punktu startu: zaznacz, kiedy serwis był robiony ostatnio, a Stint wyliczy następny termin."
+  ],
+  [
+   "Jak przenieść dziennik z Fuelio lub Drivvo?",
+   "Wyeksportuj CSV w starej aplikacji. W Stint otwórz Ustawienia → Dane → Importuj plik, notatki lub zdjęcie i wybierz plik. Powtórzone wpisy zostaną pominięte, a ostatni import można cofnąć."
+  ],
+  [
+   "Mam wszystko w notatkach albo na papierze. Da się to przenieść?",
+   "Tak. W Stint otwórz Ustawienia → Dane → Importuj plik, notatki lub zdjęcie. Wklej tekst, jedna rzecz w wierszu, albo wybierz PDF lub zdjęcie faktury z warsztatu. Stint odczyta je na iPhonie, a ty sprawdzisz każdy wpis przed dodaniem. Daty, których nie ma w tekście, są szacowane z przebiegu."
+  ],
+  [
+   "Jak zrobić kopię albo wyeksportować dane?",
+   "Ustawienia → Dane → Eksportuj do CSV zapisuje wszystkie wpisy z dziennika. Historię auta w PDF znajdziesz w karcie auta. Przy włączonym iCloud wszystko jest też w twoim prywatnym iCloud."
+  ],
+  [
+   "Jak usunąć swoje dane?",
+   "Aby wymazać wszystko, otwórz Stint → Ustawienia → Wymaż wszystkie dane: auta, wpisy, plany i zdjęcia znikną z tego urządzenia i z iCloud na wszystkich twoich urządzeniach. Pojedyncze wpisy i auta też usuniesz w aplikacji."
+  ]
+ ]
+}
